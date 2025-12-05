@@ -1,0 +1,2 @@
+This message is from inside the block.
+It will close when the block ends.
